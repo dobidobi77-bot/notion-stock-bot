@@ -10,12 +10,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4  # v3에서 v4로 최신 업데이트 완료!
+        uses: actions/checkout@v7
 
       - name: Set up Python
-        uses: actions/setup-python@v5  # v4에서 v5로 최신 업데이트 완료!
+        uses: actions/setup-python@v7
         with:
-          python-version: '3.9'
+          python-version: '3.13'
 
       - name: Install dependencies
         run: pip install yfinance requests
